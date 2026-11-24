@@ -21,11 +21,13 @@ body {
   background-color: var(--color-creme);
 }
 
-header {
+.header {
   width: 100%;
   background-color: var(--color-dark);
   padding: 1rem 0.5rem;
   border-bottom: 0.125rem solid var(--color-blue);
+  position: sticky;
+  top: 0;
 
   & nav {
     max-width: 75rem;
@@ -103,6 +105,130 @@ header {
 
 .menu a:hover {
   background-color: var(--color-pink);
+}
+
+/* noticias */
+
+.noticias {
+  max-width: 75rem;
+  margin: auto;
+  padding: 3rem 1rem;
+}
+
+.noticias-header {
+  margin-bottom: 2rem;
+}
+
+.noticias-header h1 {
+  margin: 1rem 0 0.5rem;
+  color: var(--color-dark);
+  font-size: 2rem;
+}
+
+.noticias-tag {
+  display: inline-block;
+
+  padding: 0.5rem 0.85rem;
+
+  background-color: var(--color-lime);
+  color: var(--color-dark);
+  border-radius: 2rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.noticias-header p {
+  color: #888;
+  line-height: 1.6;
+}
+
+.lista-noticias {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 1rem;
+}
+
+.card-noticia {
+  height: 100%;
+  overflow: hidden;
+
+  border-radius: 1rem;
+  background-color: var(--color-dark);
+  box-shadow: 0 0.5rem 1rem rgba(19, 35, 91, 0.321);
+
+  display: flex;
+  flex-direction: column;
+  transition: all 300ms ease-in;
+}
+
+.card-noticia img {
+  width: 100%;
+  height: 14rem;
+  object-fit: cover;
+}
+
+.card-noticia div {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  flex: 1;
+}
+
+.card-fonte {
+  color: var(--color-lime);
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.card-noticia h2 {
+  color: var(--color-creme);
+  margin-bottom: 0.75rem;
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+.card-noticia p {
+  color: #c2c0d4;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.card-data {
+  font-size: 0.75rem;
+  color: #9998b0;
+  padding-top: 1rem;
+  margin-top: auto;
+}
+
+.card-noticia a {
+  display: inline-block;
+  background-color: var(--color-blue);
+  color: var(--color-creme);
+  text-align: center;
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  transition: all 300ms ease-in;
+}
+
+.card-noticia a:hover {
+  background-color: var(--color-pink);
+  color: var(--color-blue);
+}
+
+.card-noticia a:focus-visible {
+  outline: 0.125rem solid var(--color-pink);
+  outline-offset: 0.25;
+}
+
+/* footer */
+footer {
+  background-color: var(--color-dark);
+  color: var(--color-creme);
+  padding: 2rem 1rem;
+  text-align: center;
 }
 
 /* modal */
@@ -271,7 +397,7 @@ header {
     width: auto;
   }
 
-  nav button {
+  .header nav button {
     display: none;
   }
 }
