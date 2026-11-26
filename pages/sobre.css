@@ -1,0 +1,130 @@
+/* sobre (usa as variáveis e o header/menu/footer do ../style.css) */
+
+.sobre {
+  max-width: 75rem;
+  margin: auto;
+  padding: 3rem 1rem;
+}
+
+.sobre-header {
+  margin-bottom: 2rem;
+}
+
+.sobre-header h1 {
+  margin: 1rem 0 0.5rem;
+  color: var(--color-dark);
+  font-size: 2rem;
+}
+
+.sobre-tag {
+  display: inline-block;
+
+  padding: 0.5rem 0.85rem;
+
+  background-color: var(--color-lime);
+  color: var(--color-dark);
+  border-radius: 2rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.sobre-header p {
+  color: #888;
+  line-height: 1.6;
+}
+
+.sobre-secao {
+  margin-bottom: 3rem;
+}
+
+.sobre-secao h2 {
+  margin-bottom: 1.5rem;
+  color: var(--color-dark);
+  font-size: 1.5rem;
+}
+
+/* cards */
+.lista-sobre {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 1rem;
+}
+
+.card-sobre {
+  height: 100%;
+  padding: 1.25rem;
+
+  border-radius: 1rem;
+  background-color: var(--color-dark);
+  box-shadow: 0 0.5rem 1rem rgba(19, 35, 91, 0.321);
+
+  transition: all 300ms ease-in;
+}
+
+.card-sobre-destaque {
+  margin-bottom: 3rem;
+}
+
+.card-sobre-rotulo {
+  display: block;
+  color: var(--color-lime);
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.card-sobre h3 {
+  color: var(--color-creme);
+  margin-bottom: 0.75rem;
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+.card-sobre p {
+  color: #c2c0d4;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.card-sobre p + p {
+  margin-top: 0.75rem;
+}
+
+/* o que cobrimos */
+.lista-temas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.lista-temas li {
+  padding: 0.5rem 0.85rem;
+
+  background-color: var(--color-lime);
+  color: var(--color-dark);
+  border-radius: 2rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* botão */
+.botao-sobre {
+  display: inline-block;
+  background-color: var(--color-blue);
+  color: var(--color-creme);
+  text-align: center;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  transition: all 300ms ease-in;
+}
+
+.botao-sobre:hover {
+  background-color: var(--color-pink);
+  color: var(--color-blue);
+}
+
+.botao-sobre:focus-visible {
+  outline: 0.125rem solid var(--color-pink);
+  outline-offset: 0.25rem;
+}
